@@ -1,8 +1,8 @@
 # Overview
 
-# First Battle
+# Initial Battle
 
-Armies start the battle scattered and units will be **Deployed** from randomly selected **Entry Edges**.
+Both armies are searching for clues where a powerful artifact is located. Armies start the battle scattered and units will be **Deployed** from randomly selected **Entry Edges**.
 
 ## Terrain Setup
 
@@ -21,7 +21,7 @@ Special card with 6 neutral evenly spread **Entry Edges**. All **Entry Edges** a
 
 When unit is nominated to be **Deployed**, randomly select one of neutral **Entry Edges**. Assign selected **Entry Edge** to the **Active Player**. If no neutral **Entry Edge** is available, randomly select one of the **Entry Edges** already assigned to the **Active Player**. **Deploy** the unit from the selected **Entry Edge**.
 
-## End of Battle
+## End of Initial Engagement
 
 For each unit, calculate and note **Recorded Damage** by adding **Total Damage** assigned to the unit at the end of the battle and HP of models removed from the unit (this includes **Shields**). **Recorded Damage** maximum value is half to the unit's initial models HP and **Shields**, rounded down.
 
@@ -29,7 +29,7 @@ Example. For Zealot unit, 4 models with 4HP and 3 **Shields**, maximum **Recorde
 
 # Second Battle
 
-Both use the same **Army List** as during the first battle. Damage received during the first battle will impact in what state the unit will be **Deployed** during this battle.
+Both use the same **Army List** as during the first battle. Damage received during the first battle will impact in what state the unit will be **Deployed** during this battle. Some of the units received repairs and reinforcements at lease to half of it's initial strength.
 
 ## Terrain Setup
 
@@ -73,7 +73,7 @@ On result 1-3 the unit receives **Initial Damage** as indicated in the table bel
 
 If the unit was destroyed in previous battle roll D6.
 On result 1-2 the unit will not participate in this and next battle. Nominate another unit to be **Deployed**.
-On result 3-4 the unit suffers **Damage** equal to maximum **Recorded Damage** possible for the unit. This **Damage** cannot be changed by any ability. Remove models from the unit, set the **Damage Markers** for remaining **Total Damage** next to it and **Deploy** the unit.
+On result 3-4 the unit suffers **Damage** equal to [maximum **Recorded Damage** possible for the unit](#end-of-initial-engagement). This **Damage** cannot be changed by any ability. Remove models from the unit, set the **Damage Markers** for remaining **Total Damage** next to it and **Deploy** the unit.
 
 ## End of Battle
 
