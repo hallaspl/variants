@@ -1,6 +1,6 @@
 # Overview
 
-# Initial Battle
+# Initial Engagement
 
 Both armies are searching for clues where a powerful artifact is located. Armies start the battle scattered and units will be **Deployed** from randomly selected **Entry Edges**.
 
@@ -8,10 +8,20 @@ Both armies are searching for clues where a powerful artifact is located. Armies
 
 ## Mission
 
-Artifact Hunt with modifications:
-* no VP for reducing enemy supply,
-* VP scored at the 
 
+### Mission Parameters
+
+All **Mission Markers** are **Activated**.
+
+### Scoring Conditions
+
+Gain **4 VP** for each **Friendly** Unit that **CLAIM Mission Marker** and is **Wholly Withing Friendly Zone of Influence**. Remove the **Missing Marker** from the game.
+
+Gain **2 VP** for each **Mission Marker** associated with your colour that is not currently **CLAIM** by an **Enemy** Unit.
+
+### Additional Conditions
+
+**SCORING PHASE**: Same as on Artefact Hunt **Mission Card**.
 
 ## Deployment Card
 
@@ -23,13 +33,14 @@ When unit is nominated to be **Deployed**, randomly select one of neutral **Entr
 
 ## End of Initial Engagement
 
-For each unit, calculate and note **Recorded Damage** by adding **Total Damage** assigned to the unit at the end of the battle and HP of models removed from the unit (this includes **Shields**). **Recorded Damage** maximum value is half to the unit's initial models HP and **Shields**, rounded down.
+For each Unit, calculate and note **Recorded Damage** by adding **Total Damage** assigned to the Unit at the end of the battle and HP of models removed from the Unit (this includes **Shields**). **Recorded Damage** maximum value is half to the sum of the Unit's initial models HP and **Shields**, rounded down. 
 
 Example. For Zealot unit, 4 models with 4HP and 3 **Shields**, maximum **Recorded Damage** is 7. 
 
-# Second Battle
 
-Both use the same **Army List** as during the first battle. Damage received during the first battle will impact in what state the unit will be **Deployed** during this battle. Some of the units received repairs and reinforcements at lease to half of it's initial strength.
+# Claim the Obelisk
+
+Both players use the same **Army List** as during the first battle. Damage received during the first battle will impact in what state the unit will be **Deployed** during this battle. Some of the units received repairs and reinforcements at lease to half of it's initial strength.
 
 ## Terrain Setup
 
@@ -46,15 +57,15 @@ Skirmish Level: Abandoned Camp
 
 ## Deploy
 
-When a unit is nominated to be **Deployed**, check how the previous battle impacts the unit.
+When a Unit is nominated to be **Deployed**, check how the previous battle impacts the Unit.
 
-If the unit's **Recorded Damage** is less than 25% of it's total HP and **Shield**, **Deploy** it in full strength.
+If the Unit's **Recorded Damage** is less than 25% of it's total HP and **Shield**, **Deploy** it in full strength.
 
-Example. Total HP and **Shield** for Zealot unit is 15 (three models, 4HP each, and 3 **Shield**). If **Recorded Damage** is 3 or less, it lost less than 25% of it's total HP and **Shield**.
+Example. Total HP and **Shield** for Zealot Unit is 15 (three models, 4HP each, and 3 **Shield**). If **Recorded Damage** is 3 or less, it lost less than 25% of it's total HP and **Shield**.
 
-If the unit lost more than 25% of it's total HP and **Shield**, roll D6.
-On result 4-6 the **Deploy** the unit in full strength but it looses all of it's upgrades. If the units has no upgrades already, during the whole battle and the next battle treat the unit **Supply** characteristic as reduced **by 1** (to a minimum of 0) for Controlling and Contesting **Mission Markers**, completing objectives and resolving **Disengage** checks.
-On result 1-3 the unit receives **Initial Damage** as indicated in the table below. This **Damage** cannot be changed by any ability. Remove models from the unit, set the **Damage Markers** for remaining **Total Damage** next to it and **Deploy** the unit.
+If the Unit lost more than 25% of it's total HP and **Shield**, roll D6.
+On result 4-6 the **Deploy** the Unit in full strength but it looses all of it's upgrades. If the Unit has no upgrades already, during the whole battle and the next battle treat the Unit's **Supply** characteristic as reduced **by 1** (to a minimum of 0) for Controlling and Contesting **Mission Markers**, completing objectives and resolving **Disengage** checks.
+On result 1-3 the Unit receives **Initial Damage** as indicated in the table below. This **Damage** cannot be changed by any ability. Remove models from the Unit, set the **Damage Markers** for remaining **Total Damage** next to it and continue with the Unit's activation (**Deploy** or use alternative method of putting the Unit to the battlefield).
 
 | Recorded Damage | Initial Damage |
 | - | --   |
@@ -71,13 +82,13 @@ On result 1-3 the unit receives **Initial Damage** as indicated in the table bel
 | 11 | D6 + D5 |
 | 12 | 2D6 |
 
-If the unit was destroyed in previous battle roll D6.
-On result 1-2 the unit will not participate in this and next battle. Nominate another unit to be **Deployed**.
-On result 3-4 the unit suffers **Damage** equal to [maximum **Recorded Damage** possible for the unit](#end-of-initial-engagement). This **Damage** cannot be changed by any ability. Remove models from the unit, set the **Damage Markers** for remaining **Total Damage** next to it and **Deploy** the unit.
+If the Unit was destroyed in previous battle roll D6.
+On result 1-2 the Unit will not participate in this and next battle. Nominate another unit to be **Deployed**.
+On result 3-4 the Unit suffers **Damage** equal to [maximum **Recorded Damage** possible for the Unit](#end-of-initial-engagement). This **Damage** cannot be changed by any ability. Remove models from the Unit, set the **Damage Markers** for remaining **Total Damage** next to it and continue with the Unit's activation (**Deploy** or use alternative method of putting the Unit to the battlefield).
 
-## End of Battle
+## End of Claim the Obelisk
 
-Note **Total Damage** assigned to each unit at the end of the battle. Note which units were destroyed during the battle.  
+For each Unit, calculate and note **Recorded Damage** by adding **Total Damage** assigned to the Unit at the end of the battle and HP of models removed from the Unit (this includes **Shields**). **Recorded Damage** maximum value is half to the sum of the Unit's initial models HP and **Shields**, rounded down. 
 
 # Third Battle
 
