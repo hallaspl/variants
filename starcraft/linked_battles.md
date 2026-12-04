@@ -1,0 +1,99 @@
+# Overview
+
+# First Battle
+
+Armies start the battle scattered and units will be **Deployed** from randomly selected **Entry Edges**.
+
+## Terrain Setup
+
+## Mission
+
+Artifact Hunt with modifications:
+* no VP for reducing enemy supply,
+* VP scored at the 
+
+
+## Deployment Card
+
+Special card with 6 neutral evenly spread **Entry Edges**. All **Entry Edges** are not assigned to a player at the start of the battle.
+
+## Deploy
+
+When unit is nominated to be **Deployed**, randomly select one of neutral **Entry Edges**. Assign selected **Entry Edge** to the **Active Player**. If no neutral **Entry Edge** is available, randomly select one of the **Entry Edges** already assigned to the **Active Player**. **Deploy** the unit from the selected **Entry Edge**.
+
+## End of Battle
+
+For each unit, calculate and note **Recorded Damage** by adding **Total Damage** assigned to the unit at the end of the battle and HP of models removed from the unit (this includes **Shields**). **Recorded Damage** maximum value is half to the unit's initial models HP and **Shields**, rounded down.
+
+Example. For Zealot unit, 4 models with 4HP and 3 **Shields**, maximum **Recorded Damage** is 7. 
+
+# Second Battle
+
+Both use the same **Army List** as during the first battle. Damage received during the first battle will impact in what state the unit will be **Deployed** during this battle.
+
+## Terrain Setup
+
+HIGH GROUND at the center of the battlefield.
+
+## Mission
+
+NEED SOMETHING TO MOVE FOCUS OUT OF CENTER OF BATTLEFIELD
+
+## Deployment Card
+
+Standard Engagement: Gauntlet
+Skirmish Level: Abandoned Camp
+
+## Deploy
+
+When a unit is nominated to be **Deployed**, check how the previous battle impacts the unit.
+
+If the unit's **Recorded Damage** is less than 25% of it's total HP and **Shield**, **Deploy** it in full strength.
+
+Example. Total HP and **Shield** for Zealot unit is 15 (three models, 4HP each, and 3 **Shield**). If **Recorded Damage** is 3 or less, it lost less than 25% of it's total HP and **Shield**.
+
+If the unit lost more than 25% of it's total HP and **Shield**, roll D6.
+On result 4-6 the **Deploy** the unit in full strength but it looses all of it's upgrades. If the units has no upgrades already, during the whole battle and the next battle treat the unit **Supply** characteristic as reduced **by 1** (to a minimum of 0) for Controlling and Contesting **Mission Markers**, completing objectives and resolving **Disengage** checks.
+On result 1-3 the unit receives **Initial Damage** as indicated in the table below. This **Damage** cannot be changed by any ability. Remove models from the unit, set the **Damage Markers** for remaining **Total Damage** next to it and **Deploy** the unit.
+
+| Recorded Damage | Initial Damage |
+| - | --   |
+| 1 | 1 |
+| 2 | 2 |
+| 3 | D2 + 1 |
+| 4 | 2D2 |
+| 5 | D3 + D2 |
+| 6 | 3D4 |
+| 7 | D4 + D3 |
+| 8 | 3D4 |
+| 9 | D5 + D4 |
+| 10 | 2D5 |
+| 11 | D6 + D5 |
+| 12 | 2D6 |
+
+If the unit was destroyed in previous battle roll D6.
+On result 1-2 the unit will not participate in this and next battle. Nominate another unit to be **Deployed**.
+On result 3-4 the unit suffers **Damage** equal to maximum **Recorded Damage** possible for the unit. This **Damage** cannot be changed by any ability. Remove models from the unit, set the **Damage Markers** for remaining **Total Damage** next to it and **Deploy** the unit.
+
+## End of Battle
+
+Note **Total Damage** assigned to each unit at the end of the battle. Note which units were destroyed during the battle.  
+
+# Third Battle
+
+## Terrain Setup
+
+HIGH GROUND at the center of the battlefield. Players may decide to keep all of the terrain setup from the second battle.
+
+## Defender
+### Mission
+### Deployment
+Square 18" x 18" in the center of the map. All units start the battle at the center.
+Units with alternative deployment measures may start the battle in  **Reserves**.
+
+## Attacker
+### Mission
+### Deployment
+
+#### Mission
+#### Deployment
