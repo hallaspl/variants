@@ -25,11 +25,12 @@ Gain **2 VP** for each **Mission Marker** associated with your colour that is no
 
 ## Deployment Card
 
-Special card with 6 neutral evenly spread **Entry Edges**. All **Entry Edges** are not assigned to a player at the start of the battle.
+Special card with 6 neutral evenly spread **Entry Edges**. All **Entry Edges** are not assigned to the players at the start of the battle.
 
 ## Deploy
 
 When unit is nominated to be **Deployed**, randomly select one of neutral **Entry Edges**. Assign selected **Entry Edge** to the **Active Player**. If no neutral **Entry Edge** is available, randomly select one of the **Entry Edges** already assigned to the **Active Player**. **Deploy** the unit from the selected **Entry Edge**.
+The **Active Player** can use an alternative method of putting the Unit onto the battlefield. In such case no **Entry Edge** is selected and assigned to the **Active Player**. This may lead to a situation when the other player has more **Entry Edges** assigned to them.  
 
 ## End of Initial Engagement
 
