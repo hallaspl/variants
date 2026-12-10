@@ -71,7 +71,7 @@ Example. Total HP and **Shield** for Zealot Unit is 15 (three models, 4HP each, 
 
 If the Unit lost more than 25% of it's total HP and **Shield**, roll D6.
 On result 4-6 the **Deploy** the Unit in full strength but it looses all of it's upgrades. If the Unit has no upgrades already, during the whole battle and the next battle treat the Unit's **Supply** characteristic as reduced **by 1** (to a minimum of 0) for Controlling and Contesting **Mission Markers**, completing objectives and resolving **Disengage** checks.
-On result 1-3 the Unit receives **Initial Damage** as indicated in the table below. This **Damage** cannot be changed by any ability. Remove models from the Unit, set the **Damage Markers** for remaining **Total Damage** next to it and continue with the Unit's activation (**Deploy** or use alternative method of putting the Unit to the battlefield).
+On result 1-3 the Unit receives **Initial Damage** as indicated in the table below. This **Damage** cannot be changed by any ability. Resolve damage and casualties (Part 8.7.4, step 5) and continue with the Unit's activation (**Deploy** or use alternative method of putting the Unit to the battlefield).
 
 | Recorded Damage | Initial Damage |
 | - | --   |
@@ -90,7 +90,7 @@ On result 1-3 the Unit receives **Initial Damage** as indicated in the table bel
 
 If the Unit was destroyed in previous battle roll D6.
 On result 1-2 the Unit will not participate in this and next battle. Nominate another unit to be **Deployed**.
-On result 3-4 the Unit suffers **Damage** equal to [maximum **Recorded Damage** possible for the Unit](#end-of-initial-engagement). This **Damage** cannot be changed by any ability. Remove models from the Unit, set the **Damage Markers** for remaining **Total Damage** next to it and continue with the Unit's activation (**Deploy** or use alternative method of putting the Unit to the battlefield).
+On result 3-4 the Unit suffers **Damage** equal to [maximum **Recorded Damage** possible for the Unit](#end-of-initial-engagement). This **Damage** cannot be changed by any ability. Resolve damage and casualties (Part 8.7.4, step 5) and continue with the Unit's activation (**Deploy** or use alternative method of putting the Unit to the battlefield).
 
 ## End of Claim the Obelisk
 
