@@ -15,13 +15,13 @@ Both armies are searching for clues where a powerful artifact is located. Armies
 
 All **Mission Markers** are **Activated**.
 
-### Scoring Conditions
+### 2.2.2. Scoring Conditions
 
 Gain **4 VP** for each **Friendly** Unit that **CLAIM Mission Marker** and is **Wholly Withing Friendly Zone of Influence**. Remove the **Missing Marker** from the game.
 
 Gain **2 VP** for each **Mission Marker** associated with your colour that is not currently **CLAIM** by an **Enemy** Unit.
 
-### 2.2.2 Additional Conditions
+### 2.2.3 Additional Conditions
 
 **SCORING PHASE**: Same as on Artefact Hunt **Mission Card**.
 
@@ -29,7 +29,7 @@ Gain **2 VP** for each **Mission Marker** associated with your colour that is no
 
 Special card with 6 neutral evenly spread **Entry Edges**. All **Entry Edges** are not assigned to the players at the start of the battle.
 
-## Deploy
+## 2.4 Deploy
 
 When unit is nominated to be **Deployed**, randomly select one of neutral **Entry Edges**. Assign selected **Entry Edge** to the **Active Player**. If no neutral **Entry Edge** is available, randomly select one of the **Entry Edges** already assigned to the **Active Player**. **Deploy** the unit from the selected **Entry Edge**.
 
@@ -38,8 +38,7 @@ Units arriving to the battlefield by any means cannot end their activation **Wit
 The **Active Player** can use an alternative method of putting the Unit onto the battlefield. In such case no **Entry Edge** is selected and assigned to the **Active Player**. This may lead to a situation when the other player has more **Entry Edges** assigned to them.
 
 
-
-## End of Initial Engagement
+## 2.3 End of Initial Engagement
 
 For each Unit, calculate and note **Recorded Damage** by adding **Total Damage** assigned to the Unit at the end of the battle and HP of models removed from the Unit (this includes **Shields**). **Recorded Damage** maximum value is half to the sum of the Unit's initial models HP and **Shields**, rounded down. 
 
@@ -92,7 +91,7 @@ On result 1-3 the Unit receives **Initial Damage** as indicated in the table bel
 
 If the Unit was destroyed in previous battle roll D6.
 On result 1-2 the Unit will not participate in this and next battle. Nominate another unit to be **Deployed**.
-On result 3-4 the Unit suffers **Damage** equal to [maximum **Recorded Damage** possible for the Unit](#end-of-initial-engagement). This **Damage** cannot be changed by any ability. Resolve damage and casualties (*RB, Part 8.7.4, step 5*) and continue with the Unit's activation (**Deploy** or use alternative method of putting the Unit to the battlefield).
+On result 3-4 the Unit suffers **Damage** equal to [maximum **Recorded Damage** possible for the Unit](#23-end-of-initial-engagement). This **Damage** cannot be changed by any ability. Resolve damage and casualties (*RB, Part 8.7.4, step 5*) and continue with the Unit's activation (**Deploy** or use alternative method of putting the Unit to the battlefield).
 
 ## End of Claim the Obelisk
 
