@@ -45,24 +45,24 @@ For each Unit, calculate and note **Recorded Damage** by adding **Total Damage**
 Example. For Zealot unit, 4 models with 4HP and 3 **Shields**, maximum **Recorded Damage** is 7. 
 
 
-# Claim the Obelisk
+# 3. Claim the Obelisk
 
 Both players use the same **Army List** as during the first battle. Damage received during the first battle will impact in what state the unit will be **Deployed** during this battle. Some of the units received repairs and reinforcements at lease to half of it's initial strength.
 
-## Terrain Setup
+## 3.1 Terrain Setup
 
 HIGH GROUND at the center of the battlefield.
 
-## Mission
+## 3.2 Mission
 
 NEED SOMETHING TO MOVE FOCUS OUT OF CENTER OF BATTLEFIELD
 
-## Deployment Card
+## 3.3 Deployment Card
 
 Standard Engagement: Gauntlet
 Skirmish Level: Abandoned Camp
 
-## Deploy
+## 3.4 Deploy
 
 When a Unit is nominated to be **Deployed**, check how the previous battle impacts the Unit.
 
@@ -93,25 +93,22 @@ If the Unit was destroyed in previous battle roll D6.
 On result 1-2 the Unit will not participate in this and next battle. Nominate another unit to be **Deployed**.
 On result 3-4 the Unit suffers **Damage** equal to [maximum **Recorded Damage** possible for the Unit](#23-end-of-initial-engagement). This **Damage** cannot be changed by any ability. Resolve damage and casualties (*RB, Part 8.7.4, step 5*) and continue with the Unit's activation (**Deploy** or use alternative method of putting the Unit to the battlefield).
 
-## End of Claim the Obelisk
+## 3.5 End of Claim the Obelisk
 
 For each Unit, calculate and note **Recorded Damage** by adding **Total Damage** assigned to the Unit at the end of the battle and HP of models removed from the Unit (this includes **Shields**). **Recorded Damage** maximum value is half to the sum of the Unit's initial models HP and **Shields**, rounded down. 
 
-# Third Battle
+# 4. Third Battle
 
-## Terrain Setup
+## 4.1 Terrain Setup
 
 HIGH GROUND at the center of the battlefield. Players may decide to keep all of the terrain setup from the second battle.
 
-## Defender
-### Mission
-### Deployment
+## 4.2 Defender
+### 4.2.1 Mission
+### 4.2.2 Deployment
 Square 18" x 18" in the center of the map. All units start the battle at the center.
 Units with alternative deployment measures may start the battle in  **Reserves**.
 
-## Attacker
-### Mission
-### Deployment
-
-#### Mission
-#### Deployment
+## 4.3 Attacker
+### 4.3.1 Mission
+### 4.3.2 Deployment
