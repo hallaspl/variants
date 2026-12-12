@@ -2,7 +2,7 @@
 
 References to the rulebook (first printing) start with *RB*.
 
-# 2. Initial Engagement
+# Initial Engagement
 
 Both armies are searching for clues where a powerful artifact is located. Armies start the battle scattered and units will be **Deployed** from randomly selected **Entry Edges**.
 
@@ -17,9 +17,9 @@ All **Mission Markers** are **Activated**.
 
 ### 2.2.2. Scoring Conditions
 
-Gain **4 VP** for each **Friendly** Unit that **CLAIM Mission Marker** and is **Wholly Withing Friendly Zone of Influence**. Remove the **Missing Marker** from the game.
+Reducing enemy units supply does not grant **VPs**.
 
-Gain **2 VP** for each **Mission Marker** associated with your colour that is not currently **CLAIM** by an **Enemy** Unit.
+Gain **1 VP** for each **Friendly** Unit that **CLAIM Mission Marker** and is **Wholly Withing Friendly Zone of Influence**. Remove the **Missing Marker** from the game.
 
 ### 2.2.3 Additional Conditions
 
@@ -38,7 +38,9 @@ Units arriving to the battlefield by any means cannot end their activation **Wit
 The **Active Player** can use an alternative method of putting the Unit onto the battlefield. In such case no **Entry Edge** is selected and assigned to the **Active Player**. This may lead to a situation when the other player has more **Entry Edges** assigned to them.
 
 
-## 2.3 End of Initial Engagement
+## End of Initial Engagement
+
+Note **VP** gathered by each player.
 
 For each Unit, calculate and note **Recorded Damage** by adding **Total Damage** assigned to the Unit at the end of the battle and HP of models removed from the Unit (this includes **Shields**). **Recorded Damage** maximum value is half to the sum of the Unit's initial models HP and **Shields**, rounded down. 
 
@@ -47,7 +49,7 @@ Example. For Zealot unit, 4 models with 4HP and 3 **Shields**, maximum **Recorde
 
 # 3. Claim the Obelisk
 
-Both players use the same **Army List** as during the first battle. Damage received during the first battle will impact in what state the unit will be **Deployed** during this battle. Some of the units received repairs and reinforcements at lease to half of it's initial strength.
+Both players use the same **Army List** as during the first battle. Damage received during the first battle will impact in what state the unit will be **Deployed** during this battle. Some of the units received repairs and reinforcements at lease to half of it's initial strength. Players may use **VP** to provide reinforcements to the units during [Deploy procedure](#deploy-1)
 
 ## 3.1 Terrain Setup
 
@@ -57,12 +59,12 @@ HIGH GROUND at the center of the battlefield.
 
 NEED SOMETHING TO MOVE FOCUS OUT OF CENTER OF BATTLEFIELD
 
-## 3.3 Deployment Card
+## Deployment Card
 
 Standard Engagement: Gauntlet
 Skirmish Level: Abandoned Camp
 
-## 3.4 Deploy
+## Deploy
 
 When a Unit is nominated to be **Deployed**, check how the previous battle impacts the Unit.
 
@@ -70,9 +72,11 @@ If the Unit's **Recorded Damage** is less than 25% of it's total HP and **Shield
 
 Example. Total HP and **Shield** for Zealot Unit is 15 (three models, 4HP each, and 3 **Shield**). If **Recorded Damage** is 3 or less, it lost less than 25% of it's total HP and **Shield**.
 
+During the flowing procedures, the **Active Player** can spend **1 VP** gathered during [previous engagement](#end-of-initial-engagement) to set the dice to desired result instead of rolling it. 
+
 If the Unit lost more than 25% of it's total HP and **Shield**, roll D6.
-On result 4-6 the **Deploy** the Unit in full strength but it looses all of it's upgrades. If the Unit has no upgrades already, during the whole battle and the next battle treat the Unit's **Supply** characteristic as reduced **by 1** (to a minimum of 0) for Controlling and Contesting **Mission Markers**, completing objectives and resolving **Disengage** checks.
-On result 1-3 the Unit receives **Initial Damage** as indicated in the table below. This **Damage** cannot be changed by any ability. Resolve damage and casualties (*RB, Part 8.7.4, step 5*) and continue with the Unit's activation (**Deploy** or use alternative method of putting the Unit to the battlefield).
+* On result 4-6 the **Deploy** the Unit in full strength but it looses all of it's upgrades. If the Unit has no upgrades already, during the whole battle and the next battle treat the Unit's **Supply** characteristic as reduced **by 1** (to a minimum of 0) for Controlling and Contesting **Mission Markers**, completing objectives and resolving **Disengage** checks.
+* On result 1-3 the Unit receives **Initial Damage** as indicated in the table below. This **Damage** cannot be changed by any ability. Resolve damage and casualties (*RB, Part 8.7.4, step 5*) and continue with the Unit's activation (**Deploy** or use alternative method of putting the Unit to the battlefield).
 
 | Recorded Damage | Initial Damage |
 | - | --   |
@@ -90,8 +94,8 @@ On result 1-3 the Unit receives **Initial Damage** as indicated in the table bel
 | 12 | 2D6 |
 
 If the Unit was destroyed in previous battle roll D6.
-On result 1-2 the Unit will not participate in this and next battle. Nominate another unit to be **Deployed**.
-On result 3-4 the Unit suffers **Damage** equal to [maximum **Recorded Damage** possible for the Unit](#23-end-of-initial-engagement). This **Damage** cannot be changed by any ability. Resolve damage and casualties (*RB, Part 8.7.4, step 5*) and continue with the Unit's activation (**Deploy** or use alternative method of putting the Unit to the battlefield).
+* On result 1-2 the Unit will not participate in this and next battle. Nominate another unit to be **Deployed**.
+* On result 3-4 the Unit suffers **Damage** equal to [maximum **Recorded Damage** possible for the Unit](#23-end-of-initial-engagement). This **Damage** cannot be changed by any ability. Resolve damage and casualties (*RB, Part 8.7.4, step 5*) and continue with the Unit's activation (**Deploy** or use alternative method of putting the Unit to the battlefield).
 
 ## 3.5 End of Claim the Obelisk
 
